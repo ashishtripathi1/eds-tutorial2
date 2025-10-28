@@ -149,7 +149,9 @@ async function getAndApplyOffers() {
 }
 
 let atjsPromise = Promise.resolve();
+console.log('Before target metadata condition');
 if (getMetadata('target')) {
+  console.log('Inside target metadata condition');
   atjsPromise = initATJS('./at.js', {
     clientCode: 'psc',
     serverDomain: 'psc.tt.omtrdc.net',
